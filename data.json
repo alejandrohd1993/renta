@@ -1,0 +1,84 @@
+{
+    "questions": [
+        {
+            "id": "patrimonio",
+            "text": "¿El patrimonio bruto al terminar el año 2024 fue igual o superior a $211.793.000 (4.500 UVT)?",
+            "threshold": 211793000,
+            "type": "boolean"
+        },
+        {
+            "id": "ingresos",
+            "text": "¿Los ingresos brutos durante el año 2024 fueron iguales o superiores a $65.891.000 (1.400 UVT)?",
+            "threshold": 65891000,
+            "type": "boolean"
+        },
+        {
+            "id": "compras",
+            "text": "¿Los consumos con tarjeta de crédito o el valor total de compras y consumos durante el año 2024 fueron iguales o superiores a $65.891.000 (1.400 UVT)?",
+            "threshold": 65891000,
+            "type": "boolean"
+        },
+        {
+            "id": "consignaciones",
+            "text": "¿El valor total acumulado de consignaciones bancarias, depósitos o inversiones financieras durante el año 2024 fue igual o superior a $65.891.000 (1.400 UVT)?",
+            "threshold": 65891000,
+            "type": "boolean"
+        }
+    ],
+       "deadlines": [
+        { "ultimos_digitos": ["01","02"], "fecha": "Martes 12 de agosto de 2025" },
+        { "ultimos_digitos": ["03","04"], "fecha": "Miércoles 13 de agosto de 2025" },
+        { "ultimos_digitos": ["05","06"], "fecha": "Jueves 14 de agosto de 2025" },
+        { "ultimos_digitos": ["07","08"], "fecha": "Viernes 15 de agosto de 2025" },
+        { "ultimos_digitos": ["09","10"], "fecha": "Martes 19 de agosto de 2025" },
+        { "ultimos_digitos": ["11","12"], "fecha": "Miércoles 20 de agosto de 2025" },
+        { "ultimos_digitos": ["13","14"], "fecha": "Jueves 21 de agosto de 2025" },
+        { "ultimos_digitos": ["15","16"], "fecha": "Viernes 22 de agosto de 2025" },
+        { "ultimos_digitos": ["17","18"], "fecha": "Lunes 25 de agosto de 2025" },
+        { "ultimos_digitos": ["19","20"], "fecha": "Martes 26 de agosto de 2025" },
+        { "ultimos_digitos": ["21","22"], "fecha": "Miércoles 27 de agosto de 2025" },
+        { "ultimos_digitos": ["23","24"], "fecha": "Jueves 28 de agosto de 2025" },
+        { "ultimos_digitos": ["25","26"], "fecha": "Viernes 29 de agosto de 2025" },
+        { "ultimos_digitos": ["27","28"], "fecha": "Lunes 1 de septiembre de 2025" },
+        { "ultimos_digitos": ["29","30"], "fecha": "Martes 2 de septiembre de 2025" },
+        { "ultimos_digitos": ["31","32"], "fecha": "Miércoles 3 de septiembre de 2025" },
+        { "ultimos_digitos": ["33","34"], "fecha": "Jueves 4 de septiembre de 2025" },
+        { "ultimos_digitos": ["35","36"], "fecha": "Viernes 5 de septiembre de 2025" },
+        { "ultimos_digitos": ["37","38"], "fecha": "Lunes 8 de septiembre de 2025" },
+        { "ultimos_digitos": ["39","40"], "fecha": "Martes 9 de septiembre de 2025" },
+        { "ultimos_digitos": ["41","42"], "fecha": "Miércoles 10 de septiembre de 2025" },
+        { "ultimos_digitos": ["43","44"], "fecha": "Jueves 11 de septiembre de 2025" },
+        { "ultimos_digitos": ["45","46"], "fecha": "Viernes 12 de septiembre de 2025" },
+        { "ultimos_digitos": ["47","48"], "fecha": "Lunes 15 de septiembre de 2025" },
+        { "ultimos_digitos": ["49","50"], "fecha": "Martes 16 de septiembre de 2025" },
+        { "ultimos_digitos": ["51","52"], "fecha": "Miércoles 17 de septiembre de 2025" },
+        { "ultimos_digitos": ["53","54"], "fecha": "Jueves 18 de septiembre de 2025" },
+        { "ultimos_digitos": ["55","56"], "fecha": "Viernes 19 de septiembre de 2025" },
+        { "ultimos_digitos": ["57","58"], "fecha": "Lunes 22 de septiembre de 2025" },
+        { "ultimos_digitos": ["59","60"], "fecha": "Martes 23 de septiembre de 2025" },
+        { "ultimos_digitos": ["61","62"], "fecha": "Miércoles 24 de septiembre de 2025" },
+        { "ultimos_digitos": ["63","64"], "fecha": "Jueves 25 de septiembre de 2025" },
+        { "ultimos_digitos": ["65","66"], "fecha": "Viernes 26 de septiembre de 2025" },
+        { "ultimos_digitos": ["67","68"], "fecha": "Miércoles 1 de octubre de 2025" },
+        { "ultimos_digitos": ["69","70"], "fecha": "Jueves 2 de octubre de 2025" },
+        { "ultimos_digitos": ["71","72"], "fecha": "Viernes 3 de octubre de 2025" },
+        { "ultimos_digitos": ["73","74"], "fecha": "Lunes 6 de octubre de 2025" },
+        { "ultimos_digitos": ["75","76"], "fecha": "Martes 7 de octubre de 2025" },
+        { "ultimos_digitos": ["77","78"], "fecha": "Miércoles 8 de octubre de 2025" },
+        { "ultimos_digitos": ["79","80"], "fecha": "Jueves 9 de octubre de 2025" },
+        { "ultimos_digitos": ["81","82"], "fecha": "Viernes 10 de octubre de 2025" },
+        { "ultimos_digitos": ["83","84"], "fecha": "Martes 14 de octubre de 2025" },
+        { "ultimos_digitos": ["85","86"], "fecha": "Miércoles 15 de octubre de 2025" },
+        { "ultimos_digitos": ["87","88"], "fecha": "Jueves 16 de octubre de 2025" },
+        { "ultimos_digitos": ["89","90"], "fecha": "Viernes 17 de octubre de 2025" },
+        { "ultimos_digitos": ["91","92"], "fecha": "Lunes 20 de octubre de 2025" },
+        { "ultimos_digitos": ["93","94"], "fecha": "Martes 21 de octubre de 2025" },
+        { "ultimos_digitos": ["95","96"], "fecha": "Miércoles 22 de octubre de 2025" },
+        { "ultimos_digitos": ["97","98"], "fecha": "Jueves 23 de octubre de 2025" },
+        { "ultimos_digitos": ["99","00"], "fecha": "Viernes 24 de octubre de 2025" }
+    ],
+    "contador": {
+        "name": "Alejandro Hernández",
+        "phone": "+573245450380"
+    }
+}

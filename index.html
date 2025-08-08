@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Declaración de Renta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Declaración de Renta 2024</h1>
+        <p id="description">Responda las siguientes preguntas para saber si debe declarar renta.</p>
+        <div id="questions-container"></div>
+        <div id="result-container" style="display: none;">
+            <p id="result-text"></p>
+            <div id="cedula-input-container" style="display: none;">
+                <label for="cedula">Últimos dos dígitos de su cédula:</label>
+                <input type="number" id="cedula" min="0" max="99" placeholder="Ej: 25">
+                <button onclick="getDeadline()">Ver plazo</button>
+            </div>
+            <p id="deadline-text"></p>
+            <div id="contact-container">
+                <a id="whatsapp-link" href="#" target="_blank" class="whatsapp-button">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" class="whatsapp-icon">
+                    ¡Contáctame ya!
+                </a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
