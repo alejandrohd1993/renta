@@ -48,6 +48,11 @@ p {
     margin-top: 20px;
 }
 
+#cedula-input-container label {
+    display: block;
+    margin-bottom: 20px;
+}
+
 #cedula {
     padding: 8px;
     border-radius: 5px;
